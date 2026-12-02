@@ -1,0 +1,6 @@
+{
+  "name": "Exploradores de América Latina",
+  "description": "Plataforma educativa interactiva para estudiantes de primaria sobre los ambientes, relieves, recursos naturales, hidrografía, climas y biomas de América Latina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
